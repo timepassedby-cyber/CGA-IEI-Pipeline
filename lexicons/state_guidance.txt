@@ -1,0 +1,42 @@
+# State Guidance Lexicon (v2)
+# 38 seed keywords
+# Derived from VoC/NIS/TPETF theory + corpus expansion
+
+policy
+government
+national
+strategic
+planning
+regulation
+directive
+authority
+ministry
+framework
+oversight
+compliance
+standardization
+mandate
+governance
+state
+public
+institutional
+administrative
+official
+reform
+initiative
+bureau
+decree
+sovereignty
+supervision
+inspection
+accreditation
+cultivation
+collaborative
+regional
+industrial
+mode
+pathways
+quality
+coordinated
+guided
+double

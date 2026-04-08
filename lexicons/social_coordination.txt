@@ -1,0 +1,40 @@
+# Social Coordination Lexicon (v2)
+# 36 seed keywords
+# Derived from VoC/NIS/TPETF theory + corpus expansion
+
+apprenticeship
+dual
+vocational
+training
+standards
+occupation
+chambers
+qualification
+union
+tripartite
+co-determination
+partnership
+negotiation
+consensus
+collective
+stakeholder
+employer
+professional
+craft
+guild
+social
+dialogue
+cooperation
+agreement
+committee
+board
+council
+representation
+digitalization
+occupational
+modernization
+unions
+centred
+remuneration
+bipartite
+works

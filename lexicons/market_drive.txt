@@ -1,0 +1,42 @@
+# Market Drive Lexicon (v2)
+# 38 seed keywords
+# Derived from VoC/NIS/TPETF theory + corpus expansion
+
+platform
+market
+innovation
+corporate
+commercial
+startup
+credential
+competition
+investment
+enterprise
+business
+profit
+revenue
+technology
+digital
+data
+algorithm
+machine
+software
+provider
+vendor
+product
+service
+customer
+demand
+capital
+edtech
+online
+micro
+bootcamp
+workforce
+registered
+career
+wioa
+programs
+sector
+private
+employment
